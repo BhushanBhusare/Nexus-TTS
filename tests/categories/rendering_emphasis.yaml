@@ -1,0 +1,9 @@
+- id: RND_EMP_001
+  description: "Strong emphasis for commands"
+  input: "Please stop."
+  expected_output: "Please stop."
+
+- id: RND_EMP_002
+  description: "Moderate emphasis for acronyms"
+  input: "The FBI."
+  expected_output: "The F B I."

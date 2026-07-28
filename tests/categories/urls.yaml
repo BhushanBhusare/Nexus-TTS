@@ -1,0 +1,40 @@
+- id: URLS_001
+  description: Baseline test for urls 1
+  input: www.google.com
+  expected_output: w w w dot google dot com
+- id: URLS_002
+  description: Baseline test for urls 2
+  input: www.github.com
+  expected_output: w w w dot github dot com
+- id: URLS_003
+  description: Baseline test for urls 3
+  input: www.wikipedia.org
+  expected_output: w w w dot wikipedia dot org
+- id: URLS_004
+  description: Baseline test for urls 4
+  input: www.apple.com
+  expected_output: w w w dot apple dot com
+- id: URLS_005
+  description: Baseline test for urls 5
+  input: www.microsoft.com
+  expected_output: w w w dot microsoft dot com
+- id: URLS_006
+  description: Baseline test for urls 6
+  input: www.amazon.com
+  expected_output: w w w dot amazon dot com
+- id: URLS_007
+  description: Baseline test for urls 7
+  input: www.reddit.com
+  expected_output: w w w dot reddit dot com
+- id: URLS_008
+  description: Baseline test for urls 8
+  input: www.youtube.com
+  expected_output: w w w dot youtube dot com
+- id: URLS_009
+  description: Baseline test for urls 9
+  input: www.netflix.com
+  expected_output: w w w dot netflix dot com
+- id: URLS_010
+  description: Baseline test for urls 10
+  input: www.spotify.com
+  expected_output: w w w dot spotify dot com

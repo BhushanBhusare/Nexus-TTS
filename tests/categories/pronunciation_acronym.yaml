@@ -1,0 +1,8 @@
+- id: PRON_ACR_001
+  description: "Test acronym handling from dictionary"
+  input: "The API is returning an error."
+  expected_output: "The A P I is returning an error."
+- id: PRON_ACR_002
+  description: "Test another acronym"
+  input: "Deploy this on AWS."
+  expected_output: "Deploy this on A W S."

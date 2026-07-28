@@ -1,0 +1,8 @@
+- id: PRON_CACHE_001
+  description: "Test cache hit (first run)"
+  input: "The API is fast."
+  expected_output: "The A P I is fast."
+- id: PRON_CACHE_002
+  description: "Test cache hit (second run)"
+  input: "The API is fast."
+  expected_output: "The A P I is fast."

@@ -1,0 +1,40 @@
+- id: SCIE_001
+  description: Baseline test for scientific 1
+  input: 1e5
+  expected_output: 1 times ten to the power of 5
+- id: SCIE_002
+  description: Baseline test for scientific 2
+  input: '2.5e-3'
+  expected_output: 2 point 5 times ten to the power of minus 3
+- id: SCIE_003
+  description: Baseline test for scientific 3
+  input: 5E10
+  expected_output: 5 times ten to the power of 10
+- id: SCIE_004
+  description: Baseline test for scientific 4
+  input: '1.23e+4'
+  expected_output: 1 point 23 times ten to the power of 4
+- id: SCIE_005
+  description: Baseline test for scientific 5
+  input: '9.99E-9'
+  expected_output: 9 point 99 times ten to the power of minus 9
+- id: SCIE_006
+  description: Baseline test for scientific 6
+  input: 4e2
+  expected_output: 4 times ten to the power of 2
+- id: SCIE_007
+  description: Baseline test for scientific 7
+  input: 3.14e0
+  expected_output: 3 point 14 times ten to the power of 0
+- id: SCIE_008
+  description: Baseline test for scientific 8
+  input: 1e-10
+  expected_output: 1 times ten to the power of minus 10
+- id: SCIE_009
+  description: Baseline test for scientific 9
+  input: 6.02e23
+  expected_output: 6 point 02 times ten to the power of 23
+- id: SCIE_010
+  description: Baseline test for scientific 10
+  input: '1.6e-19'
+  expected_output: 1 point 6 times ten to the power of minus 19

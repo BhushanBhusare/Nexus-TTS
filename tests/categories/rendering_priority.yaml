@@ -1,0 +1,4 @@
+- id: RND_PRIO_001
+  description: "Conflict resolution between intent and emotion"
+  input: "[urgent] What are you doing?"
+  expected_output: "WHAT ARE YOU DOING?."

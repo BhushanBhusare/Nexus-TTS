@@ -1,0 +1,7 @@
+# Regex rules for pronunciations
+- pattern: '\b(FBI)\b'
+  replacement: 'F B I'
+- pattern: '\b(CIA)\b'
+  replacement: 'C I A'
+- pattern: '\b(CEO)(s?)\b'
+  replacement: 'C E O\2'

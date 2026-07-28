@@ -1,0 +1,57 @@
+# Environments
+venv/
+venv_new/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build Artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+eggs/
+*.egg
+sdist/
+wheels/
+
+# IDE / Machine Specific
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing & Profiling
+.pytest_cache/
+.coverage
+htmlcov/
+*.prof
+*.log
+import_profile.log
+cleanup_plan.txt
+
+# Generated Audio & Caches
+*.wav
+*.mp3
+tmp/
+temp/
+voice_cache/
+tts_cache/
+
+# Dummy files
+repo_dirs.txt
+repo_files.txt
+repo_md_files.txt
+scratch_files.txt
+dummy_compat.py
+dummy_compat3.py
+dummy_compat6.py
+examples_files.txt

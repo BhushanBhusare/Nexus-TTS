@@ -1,0 +1,40 @@
+- id: UNIC_001
+  description: Baseline test for unicode 1
+  input: Café
+  expected_output: Café
+- id: UNIC_002
+  description: Baseline test for unicode 2
+  input: Naïve
+  expected_output: Naïve
+- id: UNIC_003
+  description: Baseline test for unicode 3
+  input: Jalapeño
+  expected_output: Jalapeño
+- id: UNIC_004
+  description: Baseline test for unicode 4
+  input: Façade
+  expected_output: Façade
+- id: UNIC_005
+  description: Baseline test for unicode 5
+  input: Résumé
+  expected_output: Résumé
+- id: UNIC_006
+  description: Baseline test for unicode 6
+  input: El Niño
+  expected_output: El Niño
+- id: UNIC_007
+  description: Baseline test for unicode 7
+  input: Piñata
+  expected_output: Piñata
+- id: UNIC_008
+  description: Baseline test for unicode 8
+  input: Coup d'état
+  expected_output: Coup d'état
+- id: UNIC_009
+  description: Baseline test for unicode 9
+  input: Déjà vu
+  expected_output: Déjà vu
+- id: UNIC_010
+  description: Baseline test for unicode 10
+  input: Fiancé
+  expected_output: Fiancé

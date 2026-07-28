@@ -1,0 +1,40 @@
+- id: FALL_001
+  description: Baseline test for fallback 1
+  input: Use the API.
+  expected_output: Use the A P I.
+- id: FALL_002
+  description: Baseline test for fallback 2
+  input: Write SQL.
+  expected_output: Write esquel.
+- id: FALL_003
+  description: Baseline test for fallback 3
+  input: Parse JSON.
+  expected_output: Parse jay son.
+- id: FALL_004
+  description: Baseline test for fallback 4
+  input: Deploy on AWS.
+  expected_output: Deploy on A W S.
+- id: FALL_005
+  description: Baseline test for fallback 5
+  input: Read YAML.
+  expected_output: Read yamel.
+- id: FALL_006
+  description: Baseline test for fallback 6
+  input: The GUI is broken.
+  expected_output: The G U I is broken.
+- id: FALL_007
+  description: Baseline test for fallback 7
+  input: Use the CLI.
+  expected_output: Use the C L I.
+- id: FALL_008
+  description: Baseline test for fallback 8
+  input: Check the CPU.
+  expected_output: Check the C P U.
+- id: FALL_009
+  description: Baseline test for fallback 9
+  input: Upgrade the GPU.
+  expected_output: Upgrade the G P U.
+- id: FALL_010
+  description: Baseline test for fallback 10
+  input: Install OS.
+  expected_output: Install O S.

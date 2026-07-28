@@ -1,0 +1,40 @@
+- id: INTT_001
+  description: Heading with hashes
+  input: "# Section One"
+  expected_output: "Section One"
+- id: INTT_002
+  description: Heading uppercase
+  input: "SYSTEM OVERVIEW"
+  expected_output: "SYSTEM OVERVIEW."
+- id: INTT_003
+  description: Bullet list
+  input: "- Item one"
+  expected_output: "First, Item one"
+- id: INTT_004
+  description: Numbered list
+  input: "1. Item one"
+  expected_output: "Second, Item one"
+- id: INTT_005
+  description: Numbered list item 2
+  input: "2. Item two"
+  expected_output: "Third, Item two"
+- id: INTT_006
+  description: Quote
+  input: "\"Hello world\""
+  expected_output: "\"Hello world\""
+- id: INTT_007
+  description: Quote with single quotes
+  input: "'Test quote'"
+  expected_output: "'Test quote'"
+- id: INTT_008
+  description: Parenthetical
+  input: "(Additional info)"
+  expected_output: ", Additional info"
+- id: INTT_009
+  description: Parenthetical mid sentence
+  input: "The server (prod) is down"
+  expected_output: "The server, prod, is down"
+- id: INTT_010
+  description: Heading mixed
+  input: "## SUBHEADING"
+  expected_output: "SUBHEADING."

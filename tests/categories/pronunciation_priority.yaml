@@ -1,0 +1,8 @@
+- id: PRON_PRIO_001
+  description: "Test UserDict overriding TechDict"
+  input: "Our SaaS product is launching."
+  expected_output: "Our software as a service product is launching."
+- id: PRON_PRIO_002
+  description: "Test Regex fallback when no dictionary matches"
+  input: "The CIA is here."
+  expected_output: "The C I A is here."

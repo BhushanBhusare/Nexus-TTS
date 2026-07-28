@@ -1,0 +1,40 @@
+- id: PROS_001
+  description: Baseline test for prosody 1
+  input: First, we go.
+  expected_output: First, we go.
+- id: PROS_002
+  description: Baseline test for prosody 2
+  input: '- Item 1'
+  expected_output: First, Item 1
+- id: PROS_003
+  description: Baseline test for prosody 3
+  input: '- Item 2'
+  expected_output: Second, Item 2
+- id: PROS_004
+  description: Baseline test for prosody 4
+  input: 1. First thing
+  expected_output: Third, First thing
+- id: PROS_005
+  description: Baseline test for prosody 5
+  input: Wait (just a second) here.
+  expected_output: Wait, just a second, here.
+- id: PROS_006
+  description: Baseline test for prosody 6
+  input: Hello... is it me?
+  expected_output: Hello. is it me?
+- id: PROS_007
+  description: Baseline test for prosody 7
+  input: No—wait!
+  expected_output: Nowait!
+- id: PROS_008
+  description: Baseline test for prosody 8
+  input: Yes, but no.
+  expected_output: Yes,, but no.
+- id: PROS_009
+  description: Baseline test for prosody 9
+  input: I like it because it's good.
+  expected_output: I like it, because it is good.
+- id: PROS_010
+  description: Baseline test for prosody 10
+  input: A; B; C.
+  expected_output: A; B; C.

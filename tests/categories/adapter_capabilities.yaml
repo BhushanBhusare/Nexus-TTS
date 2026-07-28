@@ -1,0 +1,4 @@
+- id: ADAPT_CAP_001
+  description: "Test capability filtering throughput"
+  input: "Capabilities."
+  expected_output: "Capabilities."

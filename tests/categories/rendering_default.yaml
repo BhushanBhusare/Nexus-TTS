@@ -1,0 +1,4 @@
+- id: RND_DEF_001
+  description: "Default fallback policy"
+  input: "Testing fallback."
+  expected_output: "Testing fallback."

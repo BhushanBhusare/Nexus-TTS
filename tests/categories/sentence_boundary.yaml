@@ -1,0 +1,40 @@
+- id: BND_001
+  description: Standard sentence
+  input: Hello world.
+  expected_output: Hello world.
+- id: BND_002
+  description: Exclamation sentence
+  input: Watch out!
+  expected_output: Watch out!
+- id: BND_003
+  description: Question sentence
+  input: How are you?
+  expected_output: How are you?
+- id: BND_004
+  description: Ellipsis sentence
+  input: Wait...
+  expected_output: Wait.
+- id: BND_005
+  description: Mr.
+  input: Mr. Smith is here.
+  expected_output: Mister Smith is here.
+- id: BND_006
+  description: Dr.
+  input: Dr. Jones is ready.
+  expected_output: Doctor Jones is ready.
+- id: BND_007
+  description: etc.
+  input: Apples, bananas, etc.
+  expected_output: Apples, bananas, etc.
+- id: BND_008
+  description: Prof.
+  input: Prof. Davis is teaching.
+  expected_output: Professor Davis is teaching.
+- id: BND_009
+  description: Mrs.
+  input: Mrs. White arrived.
+  expected_output: Missus White arrived.
+- id: BND_010
+  description: Jr.
+  input: Robert Jr. is playing.
+  expected_output: Robert Junior is playing.

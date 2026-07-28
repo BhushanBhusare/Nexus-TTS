@@ -1,0 +1,40 @@
+- id: ABBR_001
+  description: Baseline test for abbreviations 1
+  input: Dr. Smith
+  expected_output: Doctor Smith
+- id: ABBR_002
+  description: Baseline test for abbreviations 2
+  input: Mr. Jones
+  expected_output: Mister Jones
+- id: ABBR_003
+  description: Baseline test for abbreviations 3
+  input: Mrs. White
+  expected_output: Missus White
+- id: ABBR_004
+  description: Baseline test for abbreviations 4
+  input: Ms. Green
+  expected_output: Miss Green
+- id: ABBR_005
+  description: Baseline test for abbreviations 5
+  input: Prof. Plum
+  expected_output: Professor Plum
+- id: ABBR_006
+  description: Baseline test for abbreviations 6
+  input: Sr. Citizen
+  expected_output: Senior Citizen
+- id: ABBR_007
+  description: Baseline test for abbreviations 7
+  input: Jr. Developer
+  expected_output: Junior Developer
+- id: ABBR_008
+  description: Baseline test for abbreviations 8
+  input: A vs. B
+  expected_output: A versus B
+- id: ABBR_009
+  description: Baseline test for abbreviations 9
+  input: St. Jude
+  expected_output: Saint Jude
+- id: ABBR_010
+  description: Baseline test for abbreviations 10
+  input: Main St.
+  expected_output: Main Street

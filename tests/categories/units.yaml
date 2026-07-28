@@ -1,0 +1,56 @@
+- id: UNIT_001
+  description: Baseline test for units 1
+  input: 10 km/h
+  expected_output: 10 kilometers per hour
+- id: UNIT_002
+  description: Baseline test for units 2
+  input: 5 m/s
+  expected_output: 5 meters per second
+- id: UNIT_003
+  description: Baseline test for units 3
+  input: 100 km
+  expected_output: 100 kilometers
+- id: UNIT_004
+  description: Baseline test for units 4
+  input: 50 kg
+  expected_output: 50 kilograms
+- id: UNIT_005
+  description: Baseline test for units 5
+  input: 20 cm
+  expected_output: 20 centimeters
+- id: UNIT_006
+  description: Baseline test for units 6
+  input: 5 mm
+  expected_output: 5 millimeters
+- id: UNIT_007
+  description: Baseline test for units 7
+  input: 10 mg
+  expected_output: 10 milligrams
+- id: UNIT_008
+  description: Baseline test for units 8
+  input: 500 ml
+  expected_output: 500 milliliters
+- id: UNIT_009
+  description: Baseline test for units 9
+  input: 60 sec
+  expected_output: 60 seconds
+- id: UNIT_010
+  description: Baseline test for units 10
+  input: 5 min
+  expected_output: 5 minutes
+- id: UNIT_011
+  description: Baseline test for units 11
+  input: 2 hr
+  expected_output: 2 hours
+- id: UNIT_012
+  description: Baseline test for units 12
+  input: 5 GB
+  expected_output: 5 gigabytes
+- id: UNIT_013
+  description: Baseline test for units 13
+  input: 10 MB
+  expected_output: 10 megabytes
+- id: UNIT_014
+  description: Baseline test for units 14
+  input: 1 TB
+  expected_output: 1 terabytes

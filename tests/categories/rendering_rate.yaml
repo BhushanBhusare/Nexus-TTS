@@ -1,0 +1,14 @@
+- id: RND_RATE_001
+  description: "Standard speaking rate"
+  input: "This is a normal sentence."
+  expected_output: "This is a normal sentence."
+
+- id: RND_RATE_002
+  description: "Urgent context rate"
+  input: "[urgent] We must go now."
+  expected_output: "WE MUST GO NOW!"
+
+- id: RND_RATE_003
+  description: "Sad context rate"
+  input: "[sad] It is a tragedy."
+  expected_output: "It is a tragedy."

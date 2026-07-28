@@ -1,0 +1,8 @@
+- id: PRON_REG_001
+  description: "Test 3-letter capital initialisms regex"
+  input: "The FBI is investigating."
+  expected_output: "The F B I is investigating."
+- id: PRON_REG_002
+  description: "Test 3-letter capital initialisms plural regex"
+  input: "Multiple CEOs attended the meeting."
+  expected_output: "Multiple C E Os attended the meeting."

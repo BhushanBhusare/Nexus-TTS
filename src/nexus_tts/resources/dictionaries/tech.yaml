@@ -1,0 +1,61 @@
+# Technical Dictionary
+SQL:
+  pronunciation: "esquel"
+  category: "database"
+API:
+  pronunciation: "A P I"
+  category: "software"
+APIs:
+  pronunciation: "A P Is"
+  category: "software"
+GUI:
+  pronunciation: "G U I"
+  category: "software"
+GUIs:
+  pronunciation: "G U Is"
+  category: "software"
+CLI:
+  pronunciation: "C L I"
+  category: "software"
+CLIs:
+  pronunciation: "C L Is"
+  category: "software"
+JSON:
+  pronunciation: "jay son"
+  category: "format"
+YAML:
+  pronunciation: "yamel"
+  category: "format"
+AWS:
+  pronunciation: "A W S"
+  category: "cloud"
+TTS:
+  pronunciation: "T T S"
+  category: "domain"
+SaaS:
+  pronunciation: "sass"
+  category: "cloud"
+PaaS:
+  pronunciation: "pass"
+  category: "cloud"
+CPU:
+  pronunciation: "C P U"
+  category: "hardware"
+CPUs:
+  pronunciation: "C P Us"
+  category: "hardware"
+GPU:
+  pronunciation: "G P U"
+  category: "hardware"
+GPUs:
+  pronunciation: "G P Us"
+  category: "hardware"
+RAM:
+  pronunciation: "ram"
+  category: "hardware"
+ROM:
+  pronunciation: "rom"
+  category: "hardware"
+OS:
+  pronunciation: "O S"
+  category: "software"

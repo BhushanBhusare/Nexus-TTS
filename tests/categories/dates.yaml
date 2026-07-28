@@ -1,0 +1,40 @@
+- id: DATE_001
+  description: Baseline test for dates 1
+  input: 12/05/2023
+  expected_output: 12 May, 2023
+- id: DATE_002
+  description: Baseline test for dates 2
+  input: 01/01/2000
+  expected_output: 1 January, 2000
+- id: DATE_003
+  description: Baseline test for dates 3
+  input: 31/10
+  expected_output: 31 October
+- id: DATE_004
+  description: Baseline test for dates 4
+  input: 15/08/2024
+  expected_output: 15 August, 2024
+- id: DATE_005
+  description: Baseline test for dates 5
+  input: 04/07
+  expected_output: 4 July
+- id: DATE_006
+  description: Baseline test for dates 6
+  input: 25/12/2025
+  expected_output: 25 December, 2025
+- id: DATE_007
+  description: Baseline test for dates 7
+  input: 11/11/11
+  expected_output: 11 November, 11
+- id: DATE_008
+  description: Baseline test for dates 8
+  input: 02/02/2022
+  expected_output: 2 February, 2022
+- id: DATE_009
+  description: Baseline test for dates 9
+  input: 29/02/2024
+  expected_output: 29 February, 2024
+- id: DATE_010
+  description: Baseline test for dates 10
+  input: 10/10/2020
+  expected_output: 10 October, 2020

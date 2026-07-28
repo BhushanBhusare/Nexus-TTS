@@ -1,0 +1,14 @@
+- id: RND_PAUSE_001
+  description: "Basic statement pause"
+  input: "This is a statement."
+  expected_output: "This is a statement."
+
+- id: RND_PAUSE_002
+  description: "Question boundary pause"
+  input: "Are you sure?"
+  expected_output: "Are you sure?"
+
+- id: RND_PAUSE_003
+  description: "Exclamation boundary pause"
+  input: "Watch out!"
+  expected_output: "Watch out!"

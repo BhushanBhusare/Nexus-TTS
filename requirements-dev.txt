@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# Development Tools
+pytest>=8.0.0
+colorama
+build
+twine
+PyYAML

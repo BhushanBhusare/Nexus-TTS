@@ -1,0 +1,40 @@
+- id: FACT_001
+  description: Baseline test for factorials 1
+  input: 5!
+  expected_output: 5 factorial
+- id: FACT_002
+  description: Baseline test for factorials 2
+  input: 10!
+  expected_output: 10 factorial
+- id: FACT_003
+  description: Baseline test for factorials 3
+  input: 3!
+  expected_output: 3 factorial
+- id: FACT_004
+  description: Baseline test for factorials 4
+  input: 0!
+  expected_output: 0 factorial
+- id: FACT_005
+  description: Baseline test for factorials 5
+  input: 1!
+  expected_output: 1 factorial
+- id: FACT_006
+  description: Baseline test for factorials 6
+  input: n!
+  expected_output: n!
+- id: FACT_007
+  description: Baseline test for factorials 7
+  input: 4!
+  expected_output: 4 factorial
+- id: FACT_008
+  description: Baseline test for factorials 8
+  input: 6!
+  expected_output: 6 factorial
+- id: FACT_009
+  description: Baseline test for factorials 9
+  input: 7!
+  expected_output: 7 factorial
+- id: FACT_010
+  description: Baseline test for factorials 10
+  input: 100!
+  expected_output: 100 factorial

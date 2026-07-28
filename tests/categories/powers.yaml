@@ -1,0 +1,40 @@
+- id: POWE_001
+  description: Baseline test for powers 1
+  input: 2^3
+  expected_output: 2 to the power of 3
+- id: POWE_002
+  description: Baseline test for powers 2
+  input: 10^6
+  expected_output: 10 to the power of 6
+- id: POWE_003
+  description: Baseline test for powers 3
+  input: 5^2
+  expected_output: 5 to the power of 2
+- id: POWE_004
+  description: Baseline test for powers 4
+  input: x^2
+  expected_output: x to the power of 2
+- id: POWE_005
+  description: Baseline test for powers 5
+  input: y^3
+  expected_output: y to the power of 3
+- id: POWE_006
+  description: Baseline test for powers 6
+  input: a^b
+  expected_output: a to the power of b
+- id: POWE_007
+  description: Baseline test for powers 7
+  input: 3^4
+  expected_output: 3 to the power of 4
+- id: POWE_008
+  description: Baseline test for powers 8
+  input: 4^5
+  expected_output: 4 to the power of 5
+- id: POWE_009
+  description: Baseline test for powers 9
+  input: 10^9
+  expected_output: 10 to the power of 9
+- id: POWE_010
+  description: Baseline test for powers 10
+  input: 2^10
+  expected_output: 2 to the power of 10

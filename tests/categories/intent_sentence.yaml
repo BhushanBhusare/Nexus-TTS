@@ -1,0 +1,40 @@
+- id: INTS_001
+  description: Basic statement
+  input: "The server is running fine."
+  expected_output: "The server is running fine."
+- id: INTS_002
+  description: Basic question
+  input: "Are you sure about this?"
+  expected_output: "Are you sure about this?"
+- id: INTS_003
+  description: Basic exclamation
+  input: "Watch out for that!"
+  expected_output: "Watch out for that!"
+- id: INTS_004
+  description: Basic command
+  input: "Stop the process immediately."
+  expected_output: "Stop the process immediately."
+- id: INTS_005
+  description: Command with please
+  input: "Please restart the server."
+  expected_output: "Please restart the server."
+- id: INTS_006
+  description: Statement fallback with question mark missing
+  input: "I wonder if it works"
+  expected_output: "I wonder if it works"
+- id: INTS_007
+  description: Exclamation with multiple marks
+  input: "Wait!!"
+  expected_output: "Wait!"
+- id: INTS_008
+  description: Command with uppercase
+  input: "EXECUTE the payload."
+  expected_output: "EXECUTE the payload."
+- id: INTS_009
+  description: Question with whitespace
+  input: "Who is there ?"
+  expected_output: "Who is there?"
+- id: INTS_010
+  description: Command 'read'
+  input: "Read the file."
+  expected_output: "Read the file."

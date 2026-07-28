@@ -1,0 +1,4 @@
+- id: ADAPT_DEG_001
+  description: "Test graceful degradation throughput"
+  input: "[urgent] What are you doing?"
+  expected_output: "WHAT ARE YOU DOING?."

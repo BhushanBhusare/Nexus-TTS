@@ -1,0 +1,4 @@
+- id: ADAPT_REG_001
+  description: "Test backend adapter framework pipeline throughput"
+  input: "Registry."
+  expected_output: "Registry."

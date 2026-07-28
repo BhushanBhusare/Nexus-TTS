@@ -1,0 +1,40 @@
+- id: PATH_001
+  description: Baseline test for paths 1
+  input: C:\Windows\System32
+  expected_output: C drive, Windows, System32 folder
+- id: PATH_002
+  description: Baseline test for paths 2
+  input: D:\Data\files
+  expected_output: D drive, Data, files folder
+- id: PATH_003
+  description: Baseline test for paths 3
+  input: E:\Music\song.mp3
+  expected_output: E drive, Music, song dot m p 3
+- id: PATH_004
+  description: Baseline test for paths 4
+  input: C:\MockUsers\Admin\Desktop\doc.pdf
+  expected_output: C drive, MockUsers, Admin, Desktop, doc dot p d f
+- id: PATH_005
+  description: Baseline test for paths 5
+  input: F:\Backup\archive.zip
+  expected_output: F drive, Backup, archive dot zip
+- id: PATH_006
+  description: Baseline test for paths 6
+  input: C:\Program Files\app.exe
+  expected_output: C drive, Program folder Files\app dot e x e
+- id: PATH_007
+  description: Baseline test for paths 7
+  input: D:\Projects\code\main.py
+  expected_output: D drive, Projects, code, main dot p y
+- id: PATH_008
+  description: Baseline test for paths 8
+  input: C:\Logs\error.log
+  expected_output: C drive, Logs, error.log
+- id: PATH_009
+  description: Baseline test for paths 9
+  input: E:\Temp\data.csv
+  expected_output: E drive, Temp, data dot c s v
+- id: PATH_010
+  description: Baseline test for paths 10
+  input: C:\root
+  expected_output: C drive, root folder

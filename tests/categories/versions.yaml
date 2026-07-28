@@ -1,0 +1,40 @@
+- id: VERS_001
+  description: Baseline test for versions 1
+  input: v1.0
+  expected_output: version 1 point 0
+- id: VERS_002
+  description: Baseline test for versions 2
+  input: v2.5.1
+  expected_output: version 2 point 5 point 1
+- id: VERS_003
+  description: Baseline test for versions 3
+  input: version 3.0
+  expected_output: version 3 point 0
+- id: VERS_004
+  description: Baseline test for versions 4
+  input: Update to v10.4.2
+  expected_output: Update to version 10 point 4 point 2
+- id: VERS_005
+  description: Baseline test for versions 5
+  input: Fixes in 4.5.1
+  expected_output: Fixes in version 4 point 5 point 1
+- id: VERS_006
+  description: Baseline test for versions 6
+  input: v0.9 beta
+  expected_output: version 0 point 9 beta
+- id: VERS_007
+  description: Baseline test for versions 7
+  input: Release 1.2
+  expected_output: Release 1 point 2
+- id: VERS_008
+  description: Baseline test for versions 8
+  input: v3.14.159
+  expected_output: version 3 point 14 point 159
+- id: VERS_009
+  description: Baseline test for versions 9
+  input: v2.0.0
+  expected_output: version 2 point 0 point 0
+- id: VERS_010
+  description: Baseline test for versions 10
+  input: v1
+  expected_output: v1

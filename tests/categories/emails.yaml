@@ -1,0 +1,43 @@
+- id: EMAI_001
+  description: Baseline test for emails 1
+  tags:
+    - email
+    - communication
+  input: user@example.com
+  expected_output: user at example dot com
+- id: EMAI_002
+  description: Baseline test for emails 2
+  input: admin@server.net
+  expected_output: admin at server dot net
+- id: EMAI_003
+  description: Baseline test for emails 3
+  input: info@company.co.uk
+  expected_output: info at company dot co dot uk
+- id: EMAI_004
+  description: Baseline test for emails 4
+  input: hello@world.org
+  expected_output: hello at world dot org
+- id: EMAI_005
+  description: Baseline test for emails 5
+  input: first.last@domain.io
+  expected_output: first dot last at domain dot io
+- id: EMAI_006
+  description: Baseline test for emails 6
+  input: contact123@site.gov
+  expected_output: contact123 at site dot gov
+- id: EMAI_007
+  description: Baseline test for emails 7
+  input: support@service.app
+  expected_output: support at service dot app
+- id: EMAI_008
+  description: Baseline test for emails 8
+  input: dev-team@project.dev
+  expected_output: dev-team at project dot dev
+- id: EMAI_009
+  description: Baseline test for emails 9
+  input: name_surname@univ.edu
+  expected_output: name_surname at univ dot edu
+- id: EMAI_010
+  description: Baseline test for emails 10
+  input: a.b@c.d.com
+  expected_output: a dot b at c dot d dot com

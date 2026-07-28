@@ -1,0 +1,8 @@
+- id: PRON_DICT_001
+  description: "Test TechDict overrides"
+  input: "I use SQL for my database."
+  expected_output: "I use esquel for my database."
+- id: PRON_DICT_002
+  description: "Test TechDict plural overrides"
+  input: "There are multiple GUIs available."
+  expected_output: "There are multiple G U Is available."

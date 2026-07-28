@@ -1,0 +1,40 @@
+- id: APOS_001
+  description: Baseline test for apostrophes 1
+  input: I'm here
+  expected_output: I am here
+- id: APOS_002
+  description: Baseline test for apostrophes 2
+  input: You're late
+  expected_output: you are late
+- id: APOS_003
+  description: Baseline test for apostrophes 3
+  input: He's fast
+  expected_output: he is fast
+- id: APOS_004
+  description: Baseline test for apostrophes 4
+  input: She's smart
+  expected_output: she is smart
+- id: APOS_005
+  description: Baseline test for apostrophes 5
+  input: It's true
+  expected_output: it is true
+- id: APOS_006
+  description: Baseline test for apostrophes 6
+  input: We're ready
+  expected_output: we are ready
+- id: APOS_007
+  description: Baseline test for apostrophes 7
+  input: They're gone
+  expected_output: they are gone
+- id: APOS_008
+  description: Baseline test for apostrophes 8
+  input: Don't stop
+  expected_output: do not stop
+- id: APOS_009
+  description: Baseline test for apostrophes 9
+  input: Can't do it
+  expected_output: cannot do it
+- id: APOS_010
+  description: Baseline test for apostrophes 10
+  input: Won't happen
+  expected_output: will not happen

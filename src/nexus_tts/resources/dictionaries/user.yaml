@@ -1,0 +1,8 @@
+# User Custom Dictionary
+SaaS:
+  pronunciation: "software as a service"
+  category: "override"
+  enabled: true
+PaaS:
+  pronunciation: "platform as a service"
+  category: "override"

@@ -1,0 +1,40 @@
+- id: EMOT_001
+  description: Baseline test for emotion 1
+  input: '[happy] I won!'
+  expected_output: I won!
+- id: EMOT_002
+  description: Baseline test for emotion 2
+  input: '[sad] I lost.'
+  expected_output: I lost.
+- id: EMOT_003
+  description: Baseline test for emotion 3
+  input: '[angry] Stop it!'
+  expected_output: Stop it!
+- id: EMOT_004
+  description: Baseline test for emotion 4
+  input: '[urgent] Run now!'
+  expected_output: RUN NOW!
+- id: EMOT_005
+  description: Baseline test for emotion 5
+  input: '[serious] Focus.'
+  expected_output: Focus.
+- id: EMOT_006
+  description: Baseline test for emotion 6
+  input: '[excited] Wow!'
+  expected_output: Wow!
+- id: EMOT_007
+  description: Baseline test for emotion 7
+  input: '[happy] Good morning.'
+  expected_output: Good morning!
+- id: EMOT_008
+  description: Baseline test for emotion 8
+  input: '[sad] Goodbye.'
+  expected_output: Goodbye.
+- id: EMOT_009
+  description: Baseline test for emotion 9
+  input: '[angry] No way.'
+  expected_output: No way.
+- id: EMOT_010
+  description: Baseline test for emotion 10
+  input: '[urgent] Help!'
+  expected_output: HELP!
